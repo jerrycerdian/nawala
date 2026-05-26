@@ -1,0 +1,13 @@
+{
+  "name": "nawala-checker-monorepo",
+  "private": true,
+  "workspaces": ["server", "bot", "web"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:bot": "npm run dev -w bot",
+    "dev:web": "npm run dev -w web",
+    "build:web": "npm run build -w web",
+    "start:server": "npm run start -w server",
+    "start:bot": "npm run start -w bot"
+  }
+}
